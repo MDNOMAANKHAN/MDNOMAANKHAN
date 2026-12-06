@@ -1,15 +1,15 @@
 👋 Hi, I'm MD NOMAAN KHAN
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=180&section=header&text=MD%20NOMAAN%20KHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ASPIRING%20MULTI-CLOUD%20%26%20DEVOPS%20ENGINEER%20%7C%20AWS%20%7C%20AZURE&descSize=15&descAlignY=55" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=42A5F5&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Multi-Cloud+%26+DevOps+Engineer;AWS+%7C+Microsoft+Azure;Linux+%7C+Networking+%7C+Automation;Building+Practical+Cloud+Projects;Always+Learning.+Always+Building." alt="Typing Animation" /><br /><br />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,50:1565C0,100:42A5F5&amp;height=180&amp;section=header&amp;text=MD%20NOMAAN%20KHAN&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=ASPIRING%20MULTI-CLOUD%20%26%20DEVOPS%20ENGINEER%20%7C%20AWS%20%7C%20AZURE&amp;descSize=15&amp;descAlignY=55" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=42A5F5&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Welcome+to+my+GitHub+Profile!;Aspiring+Multi-Cloud+%26+DevOps+Engineer;AWS+%7C+Microsoft+Azure;Linux+%7C+Networking+%7C+Automation;Building+Practical+Cloud+Projects;Always+Learning.+Always+Building." alt="Typing Animation" /><br /><br />
 
 <a href="https://github.com/MDNOMAANKHAN">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/md-nomaan-khan-482485420/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://nexoratechnologies.website/">
-<img src="https://img.shields.io/badge/Portfolio-1565C0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-1565C0?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/>
 </a></div>---
 
 🙋‍♂️ About Me
@@ -32,8 +32,8 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 ☁️ Cloud Computing & Multi-Cloud
 
 <div align="center">
-<img src="https://img.shields.io/badge/Amazon_Web_Services-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
+<img src="https://img.shields.io/badge/Amazon_Web_Services-AWS-FF9900?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" alt="Amazon Web Services"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Microsoft Azure"/>
 </div>
 
 **Amazon Web Services (AWS)**
@@ -56,13 +56,13 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 🔧 DevOps & Automation
 
 <div align="center">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-<img src="https://img.shields.io/badge/Kubernetes-Learning-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes learning"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&amp;logo=terraform&amp;logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&amp;logo=ansible&amp;logoColor=white" alt="Ansible"/>
+<img src="https://img.shields.io/badge/Kubernetes-Learning-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes learning"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </div>
 
 - **Version Control:** Git and GitHub
@@ -77,9 +77,9 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 🐧 Operating Systems & Networking
 
 <div align="center">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows"/>
 </div>
 
 - **Operating Systems:** Linux, Ubuntu, Windows
@@ -91,10 +91,10 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 💻 Scripting & Tools
 
 <div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman"/>
 </div>
 
 - **Scripting:** Python fundamentals and Bash / Shell scripting
@@ -166,11 +166,11 @@ A Spotify Playlist Saver project developed as part of my college work.
 
 📊 GitHub Analytics
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=MDNOMAANKHAN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDNOMAANKHAN&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/><br /><br />
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=MDNOMAANKHAN&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub Stats"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDNOMAANKHAN&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages"/><br /><br />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MDNOMAANKHAN&theme=tokyonight&hide_border=true" alt="GitHub Streak"/><br /><br />
+<img width="70%" src="https://streak-stats.demolab.com?user=MDNOMAANKHAN&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/><br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MDNOMAANKHAN&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/></div>---
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MDNOMAANKHAN&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="Contribution Graph"/></div>---
 
 🐍 GitHub Contribution Snake
 
@@ -192,18 +192,18 @@ A Spotify Playlist Saver project developed as part of my college work.
 🤝 Connect With Me
 
 <div align="center"><a href="https://github.com/MDNOMAANKHAN">
-<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile"/>
 </a><a href="https://www.linkedin.com/in/md-nomaan-khan-482485420/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn Profile"/>
 </a><a href="https://nexoratechnologies.website/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-1565C0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-1565C0?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/>
 </a></div>---
 
 💡 My Goal
 
 Build a strong career in Multi-Cloud and DevOps Engineering by continuously learning, automating infrastructure, and gaining hands-on experience with real-world cloud technologies.
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=130&section=footer" width="100%" alt="Footer"/>☁️ Building Skills. Automating Infrastructure. Exploring Multi-Cloud.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,50:1565C0,100:42A5F5&amp;height=130&amp;section=footer" width="100%" alt="Footer"/>☁️ Building Skills. Automating Infrastructure. Exploring Multi-Cloud.
 
 ⭐ Thanks for visiting my GitHub profile!
 
