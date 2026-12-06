@@ -32,16 +32,17 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 ☁️ Cloud Computing & Multi-Cloud
 
 <div align="center">
-<img src="./assets/skills-cloud.svg" alt="AWS and Microsoft Azure skills" width="100%"/>
+<img src="https://img.shields.io/badge/Amazon_Web_Services-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
 </div>
 
 **Amazon Web Services (AWS)**
 - **Compute:** EC2, Lambda
 - **Networking:** VPC, Public and Private Subnets
-- **Identity & Access:** IAM
+- **Identity & Access Management:** IAM
 - **Database:** DynamoDB
-- **Application Integration:** API Gateway
-- **Scalability & Availability:** Elastic Load Balancing, Auto Scaling
+- **API & Integration:** API Gateway
+- **High Availability & Scaling:** Elastic Load Balancing, Auto Scaling
 
 **Microsoft Azure**
 - Cloud Computing Concepts
@@ -49,47 +50,58 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 - Azure Portal
 
 **Multi-Cloud**
-- AWS and Microsoft Azure Fundamentals
+- AWS and Azure Fundamentals
+- Cloud Infrastructure Concepts
 
 🔧 DevOps & Automation
 
 <div align="center">
-<img src="./assets/skills-devops.svg" alt="Docker, Jenkins, Terraform, Ansible, Kubernetes, Git and GitHub" width="100%"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
+<img src="https://img.shields.io/badge/Kubernetes-Learning-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes learning"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </div>
-- Git and GitHub
-- Jenkins and CI/CD Pipelines
-- Docker and Containerization
-- Ansible and Configuration Management
-- Terraform and Infrastructure as Code
-- Kubernetes fundamentals and container orchestration
-- Maven Build Tool
-- AWS Cloud Deployment
+
+- **Version Control:** Git and GitHub
+- **CI/CD:** Jenkins pipelines and build automation
+- **Containers:** Docker and containerization
+- **Configuration Management:** Ansible
+- **Infrastructure as Code:** Terraform
+- **Container Orchestration:** Kubernetes (currently learning)
+- **Build Tool:** Maven
+- **Cloud Deployment:** AWS
 
 🐧 Operating Systems & Networking
 
 <div align="center">
-<img src="./assets/skills-systems.svg" alt="Linux, Ubuntu, Windows and networking" width="100%"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
 </div>
-- Linux and Ubuntu Administration
-- Linux Server Fundamentals
-- Windows Operating Systems
-- IP Addressing and Subnetting
-- Public and Private Subnets
-- DNS, HTTP, and HTTPS Fundamentals
-- Network Troubleshooting
+
+- **Operating Systems:** Linux, Ubuntu, Windows
+- **Linux Administration:** Server fundamentals and command-line operations
+- **Networking:** IP addressing, subnetting, DNS, HTTP and HTTPS
+- **Cloud Networking:** Public and private subnet concepts
+- **Troubleshooting:** Basic network and connectivity troubleshooting
 
 💻 Scripting & Tools
 
 <div align="center">
-<img src="./assets/skills-tools.svg" alt="Python, Bash, Visual Studio Code, Postman and PuTTY" width="100%"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </div>
-- Python Fundamentals
-- Bash / Shell Scripting Fundamentals
-- Visual Studio Code
-- PuTTY and Git Bash
-- Postman
-- AWS Management Console
-- Azure Portal
+
+- **Scripting:** Python fundamentals and Bash / Shell scripting
+- **Development Tools:** Visual Studio Code, Git Bash
+- **Remote Access:** PuTTY
+- **API Testing:** Postman
+- **Cloud Consoles:** AWS Management Console and Azure Portal
 
 ---
 
@@ -99,60 +111,56 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 
 Hands-on AWS infrastructure project focused on designing and deploying a network with public and private subnets and scalable compute resources.
 
-Key Features
-
+**Key Features**
 - VPC configuration with public and private subnets
 - EC2 instance deployment
 - Bastion host connectivity using PuTTY
 - Application Load Balancer configuration
 - Auto Scaling setup
 
-Technologies: AWS VPC · EC2 · Linux · Load Balancer · Auto Scaling
+**Technologies:** AWS VPC · EC2 · Linux · Load Balancer · Auto Scaling
 
 02. 🌦️ AWS Serverless Weather Application
 
 A serverless weather application that retrieves weather information using an external weather API.
 
-Key Features
-
+**Key Features**
 - Python-based AWS Lambda function
 - OpenWeatherMap API integration
 - API Gateway REST endpoint
 - City-based weather requests
 
-Technologies: AWS Lambda · API Gateway · Python · OpenWeatherMap
+**Technologies:** AWS Lambda · API Gateway · Python · OpenWeatherMap
 
 03. 📊 AWS Serverless Marks Management Project
 
 A serverless application for managing student marks using AWS services.
 
-Key Features
-
+**Key Features**
 - AWS Lambda backend
 - DynamoDB integration
 - API Gateway integration
 - API-based data access
 
-Technologies: AWS Lambda · Amazon DynamoDB · API Gateway
+**Technologies:** AWS Lambda · Amazon DynamoDB · API Gateway
 
 04. ⚙️ Jenkins CI/CD Pipeline – Java Maven Application
 
 A hands-on DevOps project to build and automate a Java Maven application using Jenkins and GitHub.
 
-Key Features
-
+**Key Features**
 - GitHub source code integration
 - Jenkins pipeline configuration
 - Maven-based application build
 - CI/CD workflow practice
 
-Technologies: Jenkins · GitHub · Maven · Java · Linux
+**Technologies:** Jenkins · GitHub · Maven · Java · Linux
 
 05. 🎓 Dynshare – College Project
 
 A Spotify Playlist Saver project developed as part of my college work.
 
-Live Demo: https://dynshare.onrender.com/login
+**Live Demo:** https://dynshare.onrender.com/login
 
 ---
 
