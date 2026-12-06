@@ -21,7 +21,7 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 - 🎓 B.Tech in Computer Science and Engineering – Cyber Security
 - ☁️ Cloud Platforms: Amazon Web Services (AWS) and Microsoft Azure
 - 🐧 Focused on Linux and Ubuntu Administration
-- 🔧 Learning DevOps, CI/CD, and Infrastructure as Code
+- 🔧 Practical experience with DevOps tools, CI/CD, and Infrastructure as Code
 - 🌐 Interested in Cloud Networking and Infrastructure Management
 - 🎯 Career Goal: Multi-Cloud / DevOps Engineer
 
@@ -31,32 +31,43 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 
 ☁️ Cloud Computing & Multi-Cloud
 
-<div align="center"><img src="https://skillicons.dev/icons?i=aws,azure&theme=light" alt="AWS and Microsoft Azure"/><br /><br />
-<img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-Cloud-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<div align="center">
+<img src="https://img.shields.io/badge/Amazon_Web_Services-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
 </div>
 - **AWS:** EC2, VPC, IAM, Lambda, API Gateway, DynamoDB
 - Elastic Load Balancing and Auto Scaling
 - Public and Private Subnet Architecture
 - Cloud Infrastructure Fundamentals
-- **Microsoft Azure:** Cloud Concepts and Core Services (Learning)
+- **Microsoft Azure:** Cloud Concepts and Core Services
 - Multi-Cloud Fundamentals
 
 🔧 DevOps & Automation
 
-<div align="center"><img src="https://skillicons.dev/icons?i=docker,jenkins,terraform,ansible,kubernetes,git,github" alt="DevOps Tools"/></div>
+<div align="center">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
+<img src="https://img.shields.io/badge/Kubernetes-Learning-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes learning"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</div>
 - Git and GitHub
 - Jenkins and CI/CD Pipelines
 - Docker and Containerization
 - Ansible and Configuration Management
 - Terraform and Infrastructure as Code
-- Kubernetes Fundamentals
 - Maven Build Tool
 - AWS Cloud Deployment
 
 🐧 Operating Systems & Networking
 
-<div align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Operating Systems"/></div>
+<div align="center">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+</div>
 - Linux and Ubuntu Administration
 - Linux Server Fundamentals
 - Windows Operating Systems
@@ -67,7 +78,12 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 
 💻 Scripting & Tools
 
-<div align="center"><img src="https://skillicons.dev/icons?i=python,bash,vscode,postman" alt="Scripting and Tools"/></div>
+<div align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</div>
 - Python Fundamentals
 - Bash / Shell Scripting Fundamentals
 - Visual Studio Code
@@ -78,18 +94,9 @@ I'm building practical skills in AWS, Microsoft Azure, Linux system administrati
 
 ---
 
-📚 Currently Learning
+📌 Current Focus
 
-<div align="center"><img src="https://skillicons.dev/icons?i=aws,azure,docker,jenkins,terraform,ansible,kubernetes,linux&perline=8" alt="Currently Learning"/></div>
-- Microsoft Azure Administration and Core Services
-- AWS and Azure Multi-Cloud Concepts
-- Docker and Containerization
-- Jenkins and CI/CD Pipeline Automation
-- Ansible Playbooks and Configuration Management
-- Terraform and Infrastructure as Code
-- Kubernetes Fundamentals
-- Advanced Linux Administration
-- Cloud Networking and Security
+- Kubernetes fundamentals (currently learning)
 
 ---
 
