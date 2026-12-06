@@ -1,6 +1,6 @@
 👋 Hi, I'm MD NOMAAN KHAN
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=180&section=header&text=MD%20NOMAAN%20KHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ASPIRING%20CLOUD%20ENGINEER%20%7C%20AWS%20%7C%20LINUX%20%7C%20DEVOPS&descSize=15&descAlignY=55" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=42A5F5&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Cloud+Engineer;AWS+Cloud+Infrastructure+Enthusiast;Linux+%7C+Networking+%7C+DevOps;Building+Practical+Cloud+Projects;Always+Learning.+Always+Building." alt="Typing Animation" /><br /><br />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=180&section=header&text=MD%20NOMAAN%20KHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ASPIRING%20MULTI-CLOUD%20%26%20DEVOPS%20ENGINEER%20%7C%20AWS%20%7C%20AZURE&descSize=15&descAlignY=55" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=42A5F5&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Multi-Cloud+%26+DevOps+Engineer;AWS+%7C+Microsoft+Azure;Linux+%7C+Networking+%7C+Automation;Building+Practical+Cloud+Projects;Always+Learning.+Always+Building." alt="Typing Animation" /><br /><br />
 
 <a href="https://github.com/MDNOMAANKHAN">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -14,143 +14,102 @@
 
 🙋‍♂️ About Me
 
-I'm a Computer Science and Engineering graduate with an academic focus on Cyber Security, and a strong passion for Cloud Computing, AWS Infrastructure, Linux Systems, Networking, and DevOps Technologies.
+I'm a Computer Science and Engineering graduate with an academic focus on Cyber Security and a strong interest in Cloud Computing, Multi-Cloud Technologies, and DevOps Engineering.
 
-Although my academic background is in Cyber Security, I've developed a strong interest in Cloud Computing and enjoy exploring AWS services, cloud infrastructure, Linux administration, and networking.
-
-I'm focused on gaining practical experience through hands-on projects and continuously developing my skills to build a career in Cloud Engineering and Cloud Support.
+I'm building practical skills in AWS, Microsoft Azure, Linux system administration, networking, cloud infrastructure, and DevOps tools. I enjoy learning by deploying and managing infrastructure, automating workflows, and working on hands-on projects.
 
 - 🎓 B.Tech in Computer Science and Engineering – Cyber Security
-- ☁️ Primary Interest: Cloud Computing and AWS
-- 🐧 Exploring Linux and Ubuntu Administration
-- 🌐 Interested in Networking and Cloud Security
-- 🚀 Learning DevOps and Multi-Cloud Technologies
-- 🎯 Career Goal: Cloud Engineer / Cloud Support Engineer
+- ☁️ Cloud Platforms: Amazon Web Services (AWS) and Microsoft Azure
+- 🐧 Focused on Linux and Ubuntu Administration
+- 🔧 Learning DevOps, CI/CD, and Infrastructure as Code
+- 🌐 Interested in Cloud Networking and Infrastructure Management
+- 🎯 Career Goal: Multi-Cloud / DevOps Engineer
 
 ---
 
 🛠️ Technical Skills
 
-☁️ Cloud Computing & AWS
+☁️ Cloud Computing & Multi-Cloud
 
-<div align="center"><img src="https://skillicons.dev/icons?i=aws&theme=light" alt="AWS"/><br /><br />
-
-<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/Amazon_VPC-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_IAM-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
-<img src="https://img.shields.io/badge/API_Gateway-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"/></div>- Amazon EC2
-- Amazon VPC
-- AWS IAM
-- AWS Lambda
-- Amazon API Gateway
-- Amazon DynamoDB
-- Elastic Load Balancing
-- Auto Scaling
+<div align="center"><img src="https://skillicons.dev/icons?i=aws,azure&theme=light" alt="AWS and Microsoft Azure"/><br /><br />
+<img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-Cloud-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+</div>
+- **AWS:** EC2, VPC, IAM, Lambda, API Gateway, DynamoDB
+- Elastic Load Balancing and Auto Scaling
+- Public and Private Subnet Architecture
 - Cloud Infrastructure Fundamentals
+- **Microsoft Azure:** Cloud Concepts and Core Services (Learning)
+- Multi-Cloud Fundamentals
 
-🌐 Networking Fundamentals
+🔧 DevOps & Automation
 
-- IP Addressing
-- Public and Private Subnets
-- VPC Networking
-- Basic DNS Concepts
-- HTTP and HTTPS Fundamentals
-- Network Troubleshooting Fundamentals
+<div align="center"><img src="https://skillicons.dev/icons?i=docker,jenkins,terraform,ansible,kubernetes,git,github" alt="DevOps Tools"/></div>
+- Git and GitHub
+- Jenkins and CI/CD Pipelines
+- Docker and Containerization
+- Ansible and Configuration Management
+- Terraform and Infrastructure as Code
+- Kubernetes Fundamentals
+- Maven Build Tool
+- AWS Cloud Deployment
 
-🐧 Operating Systems & Servers
+🐧 Operating Systems & Networking
 
-<div align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Operating Systems"/></div>- Linux Fundamentals
-- Ubuntu Administration
+<div align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Operating Systems"/></div>
+- Linux and Ubuntu Administration
 - Linux Server Fundamentals
 - Windows Operating Systems
-- Nginx (Learning)
+- IP Addressing and Subnetting
+- Public and Private Subnets
+- DNS, HTTP, and HTTPS Fundamentals
+- Network Troubleshooting
 
-💻 Programming Languages
+💻 Scripting & Tools
 
-<div align="center"><img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming Languages"/></div>- Python
-- JavaScript
-- SQL
-- HTML5
-- CSS3
-
-🌐 Frameworks & Technologies
-
-<div align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind" alt="Frameworks"/></div>- Next.js
-- React.js
-- Node.js
-- Tailwind CSS
-
-🗄️ Databases & Backend
-
-<div align="center"><img src="https://skillicons.dev/icons?i=postgres,supabase" alt="Databases"/></div>- PostgreSQL
-- Supabase
-- Amazon DynamoDB
-- Supabase Authentication
-- REST API Integration
-
-🔧 Development Tools & Deployment
-
-<div align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Development Tools"/></div>- Visual Studio Code
-- Git and GitHub
-- PuTTY
-- Git Bash
+<div align="center"><img src="https://skillicons.dev/icons?i=python,bash,vscode,postman" alt="Scripting and Tools"/></div>
+- Python Fundamentals
+- Bash / Shell Scripting Fundamentals
+- Visual Studio Code
+- PuTTY and Git Bash
 - Postman
-- Vercel
 - AWS Management Console
+- Azure Portal
 
 ---
 
 📚 Currently Learning
 
-<div align="center"><img src="https://skillicons.dev/icons?i=docker,jenkins,terraform,kubernetes,linux,aws&perline=6" alt="Currently Learning"/></div>- Docker and Containerization
-- Jenkins and CI/CD Pipelines
+<div align="center"><img src="https://skillicons.dev/icons?i=aws,azure,docker,jenkins,terraform,ansible,kubernetes,linux&perline=8" alt="Currently Learning"/></div>
+- Microsoft Azure Administration and Core Services
+- AWS and Azure Multi-Cloud Concepts
+- Docker and Containerization
+- Jenkins and CI/CD Pipeline Automation
+- Ansible Playbooks and Configuration Management
 - Terraform and Infrastructure as Code
 - Kubernetes Fundamentals
-- AWS CloudFormation
 - Advanced Linux Administration
-- Cloud Security and Networking
-- Multi-Cloud Technologies
+- Cloud Networking and Security
 
 ---
 
 🚀 Featured Projects
 
-01. 🎮 ARENAGG – Esports Tournament Platform
+01. ☁️ AWS Cloud Infrastructure – VPC, EC2 & Auto Scaling
 
-A community esports tournament hosting platform designed for Free Fire MAX, BGMI, and Valorant.
+Hands-on AWS infrastructure project focused on designing and deploying a network with public and private subnets and scalable compute resources.
 
 Key Features
 
-- Tournament creation and management
-- Team registration system
-- Registration verification
-- Manual UPI payment verification
-- Admin dashboard
-- Tournament status management
+- VPC configuration with public and private subnets
+- EC2 instance deployment
+- Bastion host connectivity using PuTTY
+- Application Load Balancer configuration
+- Auto Scaling setup
 
-Technologies: Next.js · React.js · Supabase · PostgreSQL · Tailwind CSS
+Technologies: AWS VPC · EC2 · Linux · Load Balancer · Auto Scaling
 
-<div align="center"><a href="https://github.com/MDNOMAANKHAN/arenagg-tournament-app">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="View ARENAGG"/>
-</a></div>02. 🏥 Nexora MediBook – Clinic Appointment Platform
-
-A clinic appointment and token management platform designed to simplify patient booking and doctor queue management.
-
-Planned Features
-
-- Sequential patient token generation
-- Doctor session management
-- Clinic administration dashboard
-- Patient booking system
-- Doctor availability management
-
-Technologies: Next.js · React.js · Supabase · PostgreSQL
-
-<div align="center"><a href="https://nexoratechnologies.website/">
-<img src="https://img.shields.io/badge/NEXORA_TECHNOLOGIES-1565C0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Nexora"/>
-</a></div>03. 🌦️ AWS Serverless Weather Application
+02. 🌦️ AWS Serverless Weather Application
 
 A serverless weather application that retrieves weather information using an external weather API.
 
@@ -163,22 +122,7 @@ Key Features
 
 Technologies: AWS Lambda · API Gateway · Python · OpenWeatherMap
 
-04. ☁️ AWS Cloud Infrastructure Project
-
-Hands-on AWS infrastructure project focused on deploying and managing cloud resources.
-
-Key Features
-
-- VPC configuration
-- Public and private subnet architecture
-- EC2 instance deployment
-- Bastion host connectivity using PuTTY
-- Application Load Balancer
-- Auto Scaling configuration
-
-Technologies: AWS VPC · EC2 · IAM · Load Balancer · Auto Scaling · Linux
-
-05. 📊 AWS Serverless Marks Management Project
+03. 📊 AWS Serverless Marks Management Project
 
 A serverless application for managing student marks using AWS services.
 
@@ -190,6 +134,25 @@ Key Features
 - API-based data access
 
 Technologies: AWS Lambda · Amazon DynamoDB · API Gateway
+
+04. ⚙️ Jenkins CI/CD Pipeline – Java Maven Application
+
+A hands-on DevOps project to build and automate a Java Maven application using Jenkins and GitHub.
+
+Key Features
+
+- GitHub source code integration
+- Jenkins pipeline configuration
+- Maven-based application build
+- CI/CD workflow practice
+
+Technologies: Jenkins · GitHub · Maven · Java · Linux
+
+05. 🎓 Dynshare – College Project
+
+A Spotify Playlist Saver project developed as part of my college work.
+
+Live Demo: https://dynshare.onrender.com/login
 
 ---
 
@@ -207,14 +170,14 @@ Technologies: AWS Lambda · Amazon DynamoDB · API Gateway
 
 🎯 Career Interests
 
-- Cloud Engineering
-- AWS Cloud Infrastructure
-- Cloud Support Engineering
-- Linux System Administration
+- Multi-Cloud Engineering (AWS and Microsoft Azure)
 - DevOps Engineering
-- Cloud Infrastructure Management
-- Technical Support and Troubleshooting
-- Networking and Cloud Security
+- Cloud Infrastructure and Deployment
+- CI/CD Automation
+- Linux System Administration
+- Infrastructure as Code
+- Cloud Networking and Security
+- Site Reliability and System Operations
 
 ---
 
@@ -230,11 +193,9 @@ Technologies: AWS Lambda · Amazon DynamoDB · API Gateway
 
 💡 My Goal
 
-Learn continuously, build practical projects, solve real-world problems, and grow in the world of Cloud Computing and DevOps.
+Build a strong career in Multi-Cloud and DevOps Engineering by continuously learning, automating infrastructure, and gaining hands-on experience with real-world cloud technologies.
 
-I'm continuously improving my technical knowledge through hands-on projects, practical experiments, and learning new technologies.
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=130&section=footer" width="100%" alt="Footer"/>☁️ Building Skills. Exploring Cloud. Creating Solutions.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=130&section=footer" width="100%" alt="Footer"/>☁️ Building Skills. Automating Infrastructure. Exploring Multi-Cloud.
 
 ⭐ Thanks for visiting my GitHub profile!
 
